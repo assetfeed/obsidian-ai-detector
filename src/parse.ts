@@ -18,7 +18,7 @@ export interface Check {
 const VERDICTS: Verdict[] = ['AI', 'HUMAN', 'UNSURE'];
 
 const toVerdict = (v: unknown): Verdict | null => {
-	const up = String(v ?? '').toUpperCase() as Verdict;
+	const up = (typeof v === 'string' ? v.toUpperCase() : '') as Verdict;
 	return VERDICTS.includes(up) ? up : null;
 };
 
