@@ -1,0 +1,33 @@
+export const S = {
+	commandNote: 'Check note for AI writing',
+	commandSelection: 'Check selection for AI writing',
+	settingKeyName: 'API key',
+	settingKeyDesc: 'Your AssetFeed API key. The text you check is sent to api.assetfeed.com. Get a key at assetfeed.com/api-keys.',
+	settingKeyPlaceholder: 'Paste your API key',
+	noKey: 'Add your AssetFeed API key in the plugin settings first.',
+	nothingToCheck: 'There is no text to check.',
+	checking: 'Checking for AI writing...',
+	unreachable: 'Could not reach the AI detector.',
+	err401: 'The AI check needs a valid AssetFeed API key.',
+	err402: 'Not enough credits for this check.',
+	err429: 'Too many checks at once. Try again in a minute.',
+	err503: 'The detector is busy, try again in a minute.',
+	errOther: 'The AI check failed.',
+	tooShort: 'The text is too short. The detector needs at least 50 words.',
+	unsupportedLanguage: 'The detector supports English text only.',
+	cannotScore: 'The detector could not score this text.',
+	modalTitle: 'AI writing check',
+	shareLabel: 'AI-written share',
+	verdictLabel: 'Verdict',
+	wordsLabel: 'Words checked',
+	verdictAI: 'Likely AI-written',
+	verdictHuman: 'Likely human-written',
+	verdictUnsure: 'Unsure',
+	flaggedTitle: 'Flagged paragraphs',
+	noFlagged: 'No paragraphs were flagged.',
+	paragraphMeta: 'Paragraph {0}, {1} words, AI score {2}%',
+	disclaimer: 'This is a probabilistic estimate, not proof.',
+} as const;
+
+export const format = (text: string, ...args: (string | number)[]): string =>
+	text.replace(/\{(\d+)\}/g, (m, i: string) => (Number(i) < args.length ? String(args[Number(i)]) : m));

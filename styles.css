@@ -1,0 +1,38 @@
+.assetfeed-ai-stats {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-3);
+	margin-bottom: var(--size-4-3);
+}
+.assetfeed-ai-stat {
+	flex: 1 1 8em;
+	padding: var(--size-4-2) var(--size-4-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+}
+.assetfeed-ai-stat-value {
+	font-size: var(--font-ui-large);
+	font-weight: var(--font-semibold);
+}
+.assetfeed-ai-stat-label,
+.assetfeed-ai-meta,
+.assetfeed-ai-note {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+.assetfeed-ai-item {
+	margin-bottom: var(--size-4-2);
+	padding: var(--size-4-2) var(--size-4-3);
+	border-left: 3px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+}
+.assetfeed-ai-item.assetfeed-ai-ai {
+	border-left-color: var(--text-error);
+}
+.assetfeed-ai-item.assetfeed-ai-unsure {
+	border-left-color: var(--text-warning);
+}
+.assetfeed-ai-text {
+	overflow-wrap: anywhere;
+}
