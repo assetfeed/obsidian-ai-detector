@@ -11,7 +11,7 @@ export const S = {
 	err401: 'The AI check needs a valid AssetFeed API key.',
 	err402: 'Not enough credits for this check.',
 	err429: 'Too many checks at once. Try again in a minute.',
-	err503: 'The detector is busy, try again in a minute.',
+	err503: 'The detector is busy. Try again in a minute.',
 	errOther: 'The AI check failed.',
 	tooShort: 'The text is too short. The detector needs at least 50 words.',
 	unsupportedLanguage: 'The detector supports English text only.',
@@ -25,7 +25,8 @@ export const S = {
 	verdictUnsure: 'Unsure',
 	flaggedTitle: 'Flagged paragraphs',
 	noFlagged: 'No paragraphs were flagged.',
-	paragraphMeta: 'Paragraph {0}, {1} words, AI score {2}%',
+	paragraphMeta: 'Paragraph {0}, AI score {2}%',
+	paragraphOnly: 'Paragraph {0}',
 	disclaimer: 'This is a probabilistic estimate, not proof.',
 } as const;
 

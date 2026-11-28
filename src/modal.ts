@@ -33,8 +33,12 @@ export class ResultModal extends Modal {
 			const text = this.paragraphs[index];
 			if (text === undefined) continue;
 			const item = contentEl.createDiv({ cls: ['assetfeed-ai-item', `assetfeed-ai-${segment.verdict.toLowerCase()}`] });
-			const pct = segment.score === null ? '-' : Math.round(segment.score * 100);
-			item.createDiv({ cls: 'assetfeed-ai-meta', text: format(S.paragraphMeta, index + 1, segment.words, pct) });
+			item.setAttribute('role', 'group');
+			item.setAttribute('aria-label', VERDICT_LABEL[segment.verdict]);
+			const meta = segment.score === null
+				? format(S.paragraphOnly, index + 1)
+				: format(S.paragraphMeta, index + 1, segment.words, Math.round(segment.score * 100));
+			item.createDiv({ cls: 'assetfeed-ai-meta', text: `${VERDICT_LABEL[segment.verdict]}. ${meta}` });
 			item.createDiv({ cls: 'assetfeed-ai-text', text: text.length > 400 ? `${text.slice(0, 400)}...` : text });
 		}
 

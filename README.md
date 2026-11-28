@@ -13,8 +13,9 @@ The detector reads English text only and needs at least 50 words. The result is 
 ## Network use and privacy
 
 - The text you check is sent to `https://api.assetfeed.com/api/v1/ai-detector/checks`. Nothing is sent until you run a command.
-- An AssetFeed API key is required. It is stored in the plugin's settings in your vault and sent as a bearer token with each check.
-- Checks made with an API key are not saved by AssetFeed.
+- An AssetFeed API key is required. It is stored unencrypted in the plugin's data file in your vault (.obsidian/plugins/assetfeed-ai-detector/data.json) and sent as a bearer token with each check.
+- Each check uses AssetFeed credits; a text that can't be scored, such as one that is too short or not in English, is not charged. Pricing: [assetfeed.com/pricing](https://assetfeed.com/pricing).
+- AssetFeed does not save AI detector checks made with an API key or keep their text; they appear only in the request log (endpoint, time, status, duration). AssetFeed does not train its models on these checks ([inference data policy](https://assetfeed.com/inference-data-policy), section 4).
 - API details: [assetfeed.com/ai-content-detector/api](https://assetfeed.com/ai-content-detector/api). Get a key: [assetfeed.com/api-keys](https://assetfeed.com/api-keys). Privacy policy: [assetfeed.com/privacy-policy](https://assetfeed.com/privacy-policy).
 
 ## Install
