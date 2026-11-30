@@ -1,7 +1,7 @@
 {
 	"id": "assetfeed-ai-detector",
 	"name": "AI Detector by AssetFeed",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.5.0",
 	"description": "Check an English note or selection for AI-written text and see the AI-written share, the verdict and the flagged paragraphs. Requires an AssetFeed API key.",
 	"author": "AssetFeed",

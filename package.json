@@ -1,6 +1,6 @@
 {
 	"name": "assetfeed-ai-detector",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Checks a note or a selection for AI-written text with the AssetFeed AI Detector API.",
 	"main": "main.js",
 	"type": "module",
